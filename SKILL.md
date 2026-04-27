@@ -6,12 +6,12 @@ description: Direct editor control for Godot projects via TCP JSON-RPC.
 You are accessing the editor directly. When modifying scenes, nodes, resources, signals, or running tests, use the `gd` CLI tool.
 
 ## Core principle
-- Edit .gd scripts and simple config files with Claude Code Read/Edit tools.
+- **CRITICAL**: Before using any command, read the corresponding `{baseDir}/docs/<category>.md` file. Do **NOT** guess command names or parameters — always look up the docs first.
+- Edit .gd scripts and simple config files with native Read/Edit tools.
 - Edit scenes, resources, node trees, signals through the Godot editor via CLI.
 
 ## CLI conventions
-- `gd <category>.<action> key=value ...` (e.g. `gd scene.inspect`, `gd run.scene_headless`)
-- **CRITICAL**: Before using any command, read the corresponding `./docs/<category>.md` file. Do NOT guess command names or parameters — always look up the docs first.
+- `{baseDir}/gd <category>.<action> key=value ...` (e.g. `gd scene.inspect`, `gd run.scene_headless`)
 - Booleans: true/false | Arrays: JSON ["a","b"] | Objects: JSON {"x":1}
 - Paths: res://... for project files, user://... for runtime data
 
