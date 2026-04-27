@@ -56,12 +56,8 @@ Then restart your agent so the skill registers.
 | **Trae** | `npx skills add rambda/godot-agent-ops -a trae` |
 | **Kilo Code** | `npx skills add rambda/godot-agent-ops -a kilo` |
 | **Qoder** | `npx skills add rambda/godot-agent-ops -a qoder` |
-| **Kiro CLI** | `npx skills add rambda/godot-agent-ops -a kiro-cli` |
 
-> **Kiro CLI users:** After installing, manually add the skill path to your custom agent's `resources` in `.kiro/agents/<agent>.json`:
-> ```json
-> { "resources": ["skill://.kiro/skills/godot-agent-ops/SKILL.md"] }
-> ```
+See [vercel-labs/skills](https://github.com/vercel-labs/skills) for more agents.
 
 Install globally (available in all projects):
 
