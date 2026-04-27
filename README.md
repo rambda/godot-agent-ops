@@ -37,7 +37,7 @@ This keeps the context footprint small and the model's attention focused on what
 ## Install
 
 ```bash
-npx skills add MintSoda/godot-agent-ops
+npx skills add rambda/godot-agent-ops
 ```
 
 Then restart your agent so the skill registers.
@@ -46,17 +46,17 @@ Then restart your agent so the skill registers.
 
 | Agent | Install command |
 |---|---|
-| **Claude Code** | `npx skills add MintSoda/godot-agent-ops -a claude-code` |
-| **Codex** | `npx skills add MintSoda/godot-agent-ops -a codex` |
-| **Cursor** | `npx skills add MintSoda/godot-agent-ops -a cursor` |
-| **Windsurf** | `npx skills add MintSoda/godot-agent-ops -a windsurf` |
-| **Augment** | `npx skills add MintSoda/godot-agent-ops -a augment` |
-| **Gemini CLI** | `npx skills add MintSoda/godot-agent-ops -a gemini-cli` |
-| **Antigravity** | `npx skills add MintSoda/godot-agent-ops -a antigravity` |
-| **Trae** | `npx skills add MintSoda/godot-agent-ops -a trae` |
-| **Kilo Code** | `npx skills add MintSoda/godot-agent-ops -a kilo` |
-| **Qoder** | `npx skills add MintSoda/godot-agent-ops -a qoder` |
-| **Kiro CLI** | `npx skills add MintSoda/godot-agent-ops -a kiro-cli` |
+| **Claude Code** | `npx skills add rambda/godot-agent-ops -a claude-code` |
+| **Codex** | `npx skills add rambda/godot-agent-ops -a codex` |
+| **Cursor** | `npx skills add rambda/godot-agent-ops -a cursor` |
+| **Windsurf** | `npx skills add rambda/godot-agent-ops -a windsurf` |
+| **Augment** | `npx skills add rambda/godot-agent-ops -a augment` |
+| **Gemini CLI** | `npx skills add rambda/godot-agent-ops -a gemini-cli` |
+| **Antigravity** | `npx skills add rambda/godot-agent-ops -a antigravity` |
+| **Trae** | `npx skills add rambda/godot-agent-ops -a trae` |
+| **Kilo Code** | `npx skills add rambda/godot-agent-ops -a kilo` |
+| **Qoder** | `npx skills add rambda/godot-agent-ops -a qoder` |
+| **Kiro CLI** | `npx skills add rambda/godot-agent-ops -a kiro-cli` |
 
 > **Kiro CLI users:** After installing, manually add the skill path to your custom agent's `resources` in `.kiro/agents/<agent>.json`:
 > ```json
@@ -66,13 +66,13 @@ Then restart your agent so the skill registers.
 Install globally (available in all projects):
 
 ```bash
-npx skills add MintSoda/godot-agent-ops -g -a claude-code
+npx skills add rambda/godot-agent-ops -g -a claude-code
 ```
 
 Or install only this specific skill from the repo:
 
 ```bash
-npx skills add MintSoda/godot-agent-ops --skill godot-agent-ops -a claude-code
+npx skills add rambda/godot-agent-ops --skill godot-agent-ops -a claude-code
 ```
 
 ---
