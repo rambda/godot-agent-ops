@@ -48,7 +48,7 @@ for (const [cat, tools] of Object.entries(groups)) {
         md += formatParams(tool);
         md += `\n**Example:**\n\n`;
         md += `\`\`\`bash\n`;
-        md += `cli/gd ${tool.method}\n`;
+        md += `{baseDir}/scripts/gd ${tool.method}\n`;
         md += `\`\`\`\n\n`;
     }
 

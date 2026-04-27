@@ -11,7 +11,7 @@ You are accessing the editor directly. When modifying scenes, nodes, resources, 
 - Edit scenes, resources, node trees, signals through the Godot editor via CLI.
 
 ## CLI conventions
-- `{baseDir}/gd <category>.<action> key=value ...` (e.g. `gd scene.inspect`, `gd run.scene_headless`)
+- `{baseDir}/scripts/gd <category>.<action> key=value ...` (e.g. `gd scene.inspect`, `gd run.scene_headless`)
 - Booleans: true/false | Arrays: JSON ["a","b"] | Objects: JSON {"x":1}
 - Paths: res://... for project files, user://... for runtime data
 
